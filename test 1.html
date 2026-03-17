@@ -1,0 +1,784 @@
+<!DOCTYPE HTML>
+<head>
+      <title>Vihanga Fernando </title>
+      <link rel="icon" type="image/x-icon" href="Main logo.ico">
+</head>
+<head>
+                            <meta charset="UTF-8">
+                            <meta name="keywords" content="HTML,css,javascript,php">
+                            <meta name="description" content="My first web site using html,css and javascript">
+                            <meta name="author" content="vihaga prebasha">
+                            <meta name="viewpoint" content="width=device-wider , intial-scale=1.0">
+
+<style>
+    
+
+    <style>
+
+     * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 40px;
+    background-color: lightblue;
+
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+}
+
+/* Desktop Menu */
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a:link{
+       link color: black; /*text-decoration: none;font-size:17px*/;
+}
+     
+
+.nav-links a:visited{
+        color:black;
+}
+     
+
+ .nav-links a:hover{
+         color:red;
+ }    
+
+ .nav-links a:{
+         activecolor: orange;   
+}
+
+
+
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    padding: 10px;
+}
+
+/* Mbar Hidden on Desktop */
+.Mbar {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.Mbar span {
+    height: 3px;
+    width: 28px;
+    background: black;
+    margin: 5px 0;
+    transition: 0.4s;
+}
+
+/* ========== MOBILE VIEW ========== */
+@media (max-width: 768px) {
+
+    .nav-links {
+        position: absolute;
+        top: 80px;
+        right: 0;
+        background: #8fb1bf;
+        width: 100%;
+        flex-direction: column;
+        flex-direction- scale:50% ;
+        align-items: center;
+        transform: translateY(-20px);
+        opacity: 0;
+        pointer-events: none;
+        transition: 0.4s ease;
+    }
+
+
+    .nav-links.nav-active{
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+
+    .nav-links li {
+        margin: 20px 0;
+    }
+
+    .Mbar {
+        display: flex;
+    }
+
+    .logo img {
+        height: 40px;
+    }
+
+}
+
+/* Active class */
+.nav-active {
+    display: flex !important;
+}                  
+.Mbar {
+    transition: transform 0.5s ease;
+}
+
+.Mbar.active {
+    transform: rotate(180deg);
+}
+
+
+
+</style>
+<style>
+    @media (max-width:768px){
+
+    .nav-links{
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+}
+
+
+     .nav-links{
+         z-index: 999;
+}
+    
+
+
+
+</style>
+
+
+
+<style>
+
+/* ===== LUXURY BLACK BACKGROUND ===== */
+body{
+    min-height:100vh;
+    background: linear-gradient(145deg, #0f0f0f, #1a1a1a, #000000);
+    background-attachment: fixed;
+    color: white;
+}
+
+/* Subtle gold glow overlay */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    background: radial-gradient(circle at top left, rgba(212,175,55,0.08), transparent 60%);
+    pointer-events:none;
+}
+
+/*===========================================================================*/
+
+body{
+    position: relative;
+    margin: 40px;
+    border: 3px solid #d4af37;
+    box-shadow:
+        0 0 20px rgba(212,175,55,0.6),
+        inset 0 0 25px rgba(212,175,55,0.3);
+}
+
+/* Inner luxury thin line */
+body:before{
+    content:"";
+    position:absolute;
+    top:0px;
+    left:0px;
+    right:0px;
+    bottom:0px;
+    border:1px solid rgba(212,175,55,0.6);
+    pointer-events:none;
+}
+
+#a{
+    border: 4px solid #d4af37;
+    padding: 10px;
+    background: #111;
+    box-shadow:
+        0 0 20px rgba(212,175,55,0.6),
+        0 0 40px rgba(212,175,55,0.4);
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+
+/* Inner thin gold line */
+#a::before{
+    content:"";
+    position:absolute;
+    inset:8px;
+    border:1px solid rgba(212,175,55,0.5);
+}
+
+#a:hover{
+    transform: scale(1.01);
+    box-shadow:
+        0 0 30px rgba(212,175,55,0.9),
+        0 0 60px rgba(212,175,55,0.6);
+}
+
+
+/*===========================================================================*/
+
+/* ===== GOLD NAVBAR ===== */
+.navbar{
+    background: #111 !important;
+    border-bottom: 2px solid #d4af37;
+    box-shadow: 0 8px 25px rgba(212,175,55,0.25);
+}
+
+/* ===== NAV LINKS GOLD STYLE ===== */
+.nav-links a{
+    color:#d4af37 !important;
+    letter-spacing:1px;
+    transition:0.3s ease;
+}
+
+.nav-links a:hover{
+    color:white !important;
+    text-shadow:0 0 10px #d4af37;
+}
+
+/* ===== MOBILE MENU LUXURY STYLE ===== */
+@media (max-width:768px){
+    .nav-links{
+        background:#111 !important;
+        border-top:1px solid #d4af37;
+        box-shadow:0 10px 25px rgba(0,0,0,0.6);
+    }
+
+
+      /* Gold Hamburger Menu */
+    .Mbar span{
+        background:#d4af37;
+
+    }
+
+    .home-hero{
+        margin:20px;
+}
+
+
+
+</style>
+
+
+
+
+
+     <nav class="navbar">
+         <div class="logo">
+               <a href="HOME.html" target="_self"><img src="Main logo 2.ico" alt="Logo"></a>
+         </div>
+                
+               <ul class="nav-links" id="navLinks">
+                        
+                       <li><a href="HOME.html" target="_self">HOME</a></li>
+                       <li><a href="QUALIFICATION.html" target="_self">QUALIFICATION</a></li>
+                       <li><a href="SKILLS.html" target="_self">SKILLS</a></li>
+                       <li><a href="SOCIAL MEDIA.html" target="_self">SOCIAL MEDIA</a></li>
+                       <li><a href="ABOUT.html" target="_self">ABOUT</a></li>
+                           
+              </ul>
+
+         </div>
+
+    <!-- Mbar -->
+    <div class="Mbar" id="Mbar">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+
+
+     <hr style=" margin:5% auto; border: 1px solid black; margin-top: 0px; background: linear-gradient(to right, red, blue);">
+
+
+<script src="script.js"></script>
+
+
+
+
+     
+</head>
+
+
+<style>
+
+
+
+ }
+
+        body{
+           background:#000;
+           color:white;
+           overflow-x:hidden;
+        }
+
+        /* particles background */
+
+        #particles-js{
+           position:fixed;
+           width:100%;
+           height:100%;
+           z-index:-1;
+        }
+
+
+
+
+
+
+</style>
+
+<body>
+
+    <div id="particles-js"></div>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script>
+
+    particlesJS("particles-js",{
+
+        particles:{
+
+            number:{value:60},
+            
+            color:{value:"#D4AF37"},
+
+            shape:{type:"circle"},
+
+            opacity:{value:0.5},
+
+            size:{value:3},
+
+            move:{speed:1}
+
+        }
+    });
+
+</script>
+
+
+
+<style>
+
+/* ===== BODY ===== */
+
+body{
+
+    margin:0;
+
+    background:#000;
+
+    font-family:"Times New Roman",serif;
+
+    overflow-x:hidden;
+
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+/* ===== HELLO TEXT ===== */
+
+.hello{
+
+    font-size:150px;
+
+    font-weight:bold;
+
+    color:#D4AF37;
+
+    letter-spacing:8px;
+
+    opacity:0;
+
+    animation:netflixIntro 1.2s forwards;
+
+    position:relative;
+
+}
+
+/* gold sweep */
+
+.hello::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.7),
+        transparent
+    );
+
+    animation:sweep 3s infinite;
+
+}
+
+/* ===== NAME ===== */
+
+.name{
+
+    font-size:70px;
+
+    color:#D4AF37;
+
+    margin-top:10px;
+
+    opacity:0;
+
+    animation:fadeUp 1s forwards;
+
+    animation-delay:1.2s;
+
+}
+
+/* ===== FOLLOW ===== */
+
+.follow{
+
+    margin-top:60px;
+
+    font-size:28px;
+
+    color:red;
+
+    letter-spacing:3px;
+
+    cursor:pointer;
+
+    position:relative;
+
+    opacity:0;
+
+    animation:fadeUp 1s forwards;
+
+    animation-delay:2s;
+
+}
+
+/* underline */
+
+.follow::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-6px;
+
+    left:0;
+
+    width:0;
+
+    height:2px;
+
+    background:red;
+
+    transition:0.4s;
+
+}
+
+.follow:hover::after{
+
+    width:100%;
+
+}
+
+/* ===== ICON SECTION ===== */
+
+.social-section{
+
+    height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+/* icons container */
+
+.icons{
+
+    display:flex;
+
+    gap:60px;
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    transition:1s;
+
+}
+
+.icons.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* 3D floating */
+
+.icons img{
+
+    width:60px;
+
+    animation:float 3s ease-in-out infinite;
+
+    transition:0.3s;
+
+}
+
+.icons img:hover{
+
+    transform:scale(1.2) rotate(10deg);
+
+}
+
+/* ===== ANIMATIONS ===== */
+
+@keyframes netflixIntro{
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(0.8);
+
+        letter-spacing:20px;
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:scale(1);
+
+        letter-spacing:8px;
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    0%{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes sweep{
+
+    0%{left:-120%;}
+    100%{left:120%;}
+
+}
+
+@keyframes float{
+
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width:768px){
+
+    .hello{
+
+        font-size:60px;
+
+    }
+
+    .name{
+
+        font-size:32px;
+
+    }
+
+    .follow{
+
+        font-size:20px;
+
+    }
+
+    .icons{
+
+        gap:25px;
+
+    }
+
+    .icons img{
+
+        width:40px;
+
+    }
+
+}
+
+</style>
+
+<!-- HERO -->
+
+<div class="hero">
+
+    <div class="hello">
+        HELLO
+    </div>
+
+    <div class="name">
+        K. Vihanga Fernando
+    </div>
+
+    <div class="follow" onclick="goIcons()">
+        Follow us
+    </div>
+
+</div>
+
+<!-- SOCIAL ICONS -->
+
+<div class="social-section">
+
+    <div class="icons" id="icons">
+
+        <img src="icon1.png">
+        <img src="icon2.png">
+        <img src="icon3.png">
+        <img src="icon4.png">
+
+    </div>
+
+</div>
+
+<script>
+
+/* smooth scroll */
+
+    function goIcons(){
+
+        document.querySelector(".social-section").scrollIntoView({
+            behavior:"smooth"
+        });
+
+    }
+
+/* scroll animation */
+
+    const icons = document.getElementById("icons");
+
+    window.addEventListener("scroll",function(){
+
+        const pos = icons.getBoundingClientRect().top;
+
+        const screen = window.innerHeight/1.3;
+
+        if(pos < screen){
+
+            icons.classList.add("show");
+
+        }
+
+    });
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
